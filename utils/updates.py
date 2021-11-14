@@ -40,3 +40,5 @@ def check_for_updates() -> None:
         console.log(
             f"Following error occured when checking for updates\n{e.__class__}, {e}"
         )
+
+# updated 2021-11-14T13:07:09
